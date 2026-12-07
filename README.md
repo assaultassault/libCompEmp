@@ -23,3 +23,4 @@
    ```bash
    dotnet build
    dotnet test
+   dotnet run --project src/CEConsole
